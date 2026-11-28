@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hampe · 中英文字体预览</title>
+<!-- Hampe is licensed under SIL OFL 1.1. See OFL.txt, UPSTREAM-NOTICES.txt and licenses/. Embedded samples retain full font copyright metadata. -->
+<style>
+/* FONT_FACES */
+:root{color-scheme:light dark;--paper:light-dark(#fbfbfa,#181a1d);--ink:light-dark(#1d252b,#edf0f2);--subtle:light-dark(#647079,#a8b0b7);--line:light-dark(#dfe3e4,#383e43);--panel:light-dark(#fff,#202429);--soft:light-dark(#f1f4f4,#292f35);--accent:light-dark(#1b6254,#8dd0bd)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 system-ui,sans-serif}
+main{max-width:920px;margin:0 auto;padding:32px}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:24px}
+.brand{font:500 34px/1.2 "Hampe Sans",sans-serif;letter-spacing:-.04em}
+.version{font-size:12px;color:var(--subtle)}
+.controls{display:flex;align-items:center;justify-content:space-between;gap:18px 32px;flex-wrap:wrap;margin-bottom:18px}
+.size-control{display:flex;align-items:center;gap:12px;font-size:13px}
+input{accent-color:var(--accent)}
+input[type="range"]{width:150px;max-width:100%;margin:0}
+output{min-width:40px;color:var(--subtle);font-variant-numeric:tabular-nums}
+fieldset{display:flex;align-items:center;gap:16px;border:0;margin:0;padding:0;min-width:0}
+legend{float:left;margin-right:18px;padding:0;font-size:13px}
+.weight-choice{display:flex;align-items:center;gap:6px;font-size:13px;white-space:nowrap;cursor:pointer}
+.weight-choice input{margin:0;width:15px;height:15px}
+.sample{--size:18px;--weight:400;font-family:"Hampe Sans",sans-serif;font-size:var(--size);font-weight:var(--weight);line-height:1.65;font-synthesis:none;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:28px;overflow-wrap:anywhere}
+.sample p{margin:0 0 .65em}
+.sample .lead{font-size:1.3em;line-height:1.5;margin:0 0 .55em}
+.sample .numbers{margin-bottom:.55em}
+.sample .punctuation{line-height:1.85;margin-bottom:0}
+.sample .ascii{white-space:pre-wrap}
+.sample section+section{border-top:1px solid var(--line);margin-top:22px;padding-top:20px}
+.section-label{font:12px/1.4 system-ui,sans-serif;color:var(--subtle);margin-bottom:12px}
+.sample pre,.sample code{font-family:"Hampe Mono",monospace;font-size:1em;font-weight:inherit;font-variant-ligatures:common-ligatures contextual;font-feature-settings:"liga" 1,"calt" 1}
+.sample pre{background:var(--soft);border-radius:7px;padding:15px 17px;margin:0;line-height:1.85;white-space:pre-wrap;overflow-wrap:anywhere}
+.sample pre code{padding:0;background:none}
+.sample .markdown h2{font:inherit;font-size:1.15em;line-height:1.5;margin:0 0 .5em}
+.sample .markdown code{font-size:.92em;background:var(--soft);padding:.12em .3em;border-radius:4px}
+.sample blockquote{border-left:3px solid var(--line);padding:2px 0 2px 14px;margin:.8em 0 0;color:var(--subtle)}
+footer{font:12px/1.7 system-ui,sans-serif;color:var(--subtle);margin-top:16px}
+a{color:var(--accent)}
+@media(max-width:600px){main{padding:24px 18px}header{align-items:center;margin-bottom:22px}.brand{font-size:30px}.version{max-width:135px;text-align:right}.controls{align-items:flex-start;gap:16px}.size-control{width:100%}input[type="range"]{flex:1;max-width:190px}fieldset{gap:18px}legend{margin-right:2px}.sample{padding:20px}.sample pre{padding:12px}.sample section+section{margin-top:18px;padding-top:18px}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="brand">Hampe</div><div class="version">{{FONT_VERSION}} · 预览版</div></header>
+<div class="controls" aria-label="字体显示设置">
+  <label class="size-control" for="size">字号 <input id="size" type="range" min="14" max="24" value="18"><output id="size-label" for="size" aria-live="off">18 px</output></label>
+  <fieldset>
+    <legend>字重</legend>
+    <label class="weight-choice"><input type="radio" name="weight" value="400" checked>常规</label>
+    <label class="weight-choice"><input type="radio" name="weight" value="500">中等</label>
+    <label class="weight-choice"><input type="radio" name="weight" value="700">粗体</label>
+  </fieldset>
+</div>
+<article class="sample" id="sample" aria-label="Hampe 综合预览">
+  <section aria-label="中英文、数字和标点">
+    <p class="lead">清晰表达，轻松阅读。 Clear type. Focused work.</p>
+    <p class="numbers">0123456789 · ¥1,280.50 · 99.8%</p>
+    <div class="punctuation"><div id="punctuation"></div><div class="ascii" id="ascii"></div></div>
+  </section>
+  <section aria-label="代码块">
+    <div class="section-label">代码 · Hampe Mono</div>
+    <pre><code id="code-sample"></code></pre>
+  </section>
+  <section class="markdown" aria-label="Markdown">
+    <div class="section-label">Markdown · Hampe Sans</div>
+    <h2>记录一点灵感</h2>
+    <p>用 Markdown 写下想法，搭配 <code>inline code</code>。</p>
+    <blockquote>把注意力留给内容。</blockquote>
+  </section>
+</article>
+<footer><span id="font-status" aria-live="polite">字体载入中</span> · 正文 Hampe Sans，代码 Hampe Mono。<br>基于 Goeist 与文渊圆体 SC，保留原作者版权。<a href="OFL.txt">SIL OFL 1.1</a> · <a href="UPSTREAM-NOTICES.txt">上游版权声明</a></footer>
+</main>
+<script>
+(() => {
+  const data = /* SPECIMEN_DATA */;
+  const sample = document.getElementById('sample');
+  const size = document.getElementById('size');
+  document.getElementById('punctuation').textContent = data.punctuation;
+  document.getElementById('ascii').textContent = data.ascii;
+  document.getElementById('code-sample').textContent = data.code;
+  function updateSize() {
+    sample.style.setProperty('--size', size.value + 'px');
+    document.getElementById('size-label').value = size.value + ' px';
+  }
+  size.addEventListener('input', updateSize);
+  for (const radio of document.querySelectorAll('input[name="weight"]')) {
+    radio.addEventListener('change', () => {
+      if (radio.checked) sample.style.setProperty('--weight', radio.value);
+    });
+  }
+  updateSize();
+  Promise.all(['Hampe Sans','Hampe Mono'].flatMap(face => [400,500,700].map(weight => document.fonts.load(weight + ' 18px "' + face + '"', data.sample).then(fonts => {
+    if (!fonts.length) throw new Error('Font not loaded: ' + face);
+  })))).then(() => {
+    document.getElementById('font-status').textContent = '六款字体已载入';
+  }).catch(() => {
+    document.getElementById('font-status').textContent = '字体载入失败';
+  });
+})();
+</script>
+</body>
+</html>

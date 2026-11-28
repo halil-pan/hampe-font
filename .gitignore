@@ -1,0 +1,9 @@
+.venv/
+.cache/
+.build/
+dist/
+__pycache__/
+.DS_Store
+specimen.html
+ligature-proof.html
+SHA256SUMS.txt

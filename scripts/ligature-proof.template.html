@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hampe · 连字与对齐</title>
+<style>
+/* FONT_FACES */
+:root{color-scheme:light;--paper:#f8f9f8;--ink:#1e292a;--muted:#63736f;--line:#d9e1dd;--green:#226b55}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 system-ui,sans-serif}main{max-width:1120px;padding:34px 26px;margin:auto}header{margin-bottom:26px}h1{font-size:26px;margin:0 0 8px;font-weight:600}p{margin:0;color:var(--muted)}.columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.panel{min-width:0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 14px}h2{font-size:16px;font-weight:600;margin:0 0 4px}.caption{font-size:12px;color:var(--muted);min-height:42px}.lines{margin-top:12px}.line{font:400 22px/2.6 var(--font);white-space:pre;background:repeating-linear-gradient(to right,transparent 0 calc(.6em - 1px),#e3e9e6 calc(.6em - 1px) .6em);margin-bottom:6px}.off{--font:"Hampe Mono",monospace;font-variant-ligatures:none}.source{--font:"Original Goeist Mono",monospace;font-variant-ligatures:common-ligatures;font-feature-settings:"liga" 1}.fixed{--font:"Hampe Mono",monospace;font-variant-ligatures:common-ligatures;font-feature-settings:"liga" 1}.off .line{font-feature-settings:"liga" 0}.source .line,.fixed .line{font-feature-settings:"liga" 1}.result{padding-top:20px;color:var(--green);font-weight:500}.note{font-size:12px;margin-top:20px;color:var(--muted)}@media(max-width:880px){.columns{grid-template-columns:1fr}.caption{min-height:0}.panel{padding:18px}.line{font-size:22px}}@media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#1c2020;--ink:#e6eeea;--muted:#acbab2;--line:#3e4b44;--green:#98d2b5}.panel{background:#252d28}.line{background:repeating-linear-gradient(to right,transparent 0 calc(.6em - 1px),#3d4a41 calc(.6em - 1px) .6em)}}
+</style></head><body><main><header><h1>连字可以保留，字符位置也可以不变。</h1><p>相同文本、相同字号。看右侧竖线是否仍在同一列。</p></header><div class="columns">
+<section class="panel off"><h2>不启用连字</h2><p class="caption">Hampe Mono · 对齐参照</p><div class="lines"></div></section>
+<section class="panel source"><h2>本次输入文件</h2><p class="caption">Goeist Mono 0.1.0 · 启用 liga 后</p><div class="lines"></div></section>
+<section class="panel fixed"><h2>保留连字，修正占位</h2><p class="caption">Hampe Mono · 原有轮廓平移，无拉伸</p><div class="lines"></div></section>
+</div><div id="result" class="result" aria-live="polite">正在核对连字开关前后的宽度……</div><p class="note">每个浅色竖格是一个西文字符位。!= 占两格，=== 占三格，&lt;==&gt; 占四格。字符内容保持不变。<br>以上为字体文件实际渲染。原版与衍生字体的版权及 OFL 授权见同目录 OFL.txt 与 licenses/。</p></main>
+<script>
+const samples=['x != y','x === y','x -> y','x <==> y'].map(s=>s.padEnd(12)+'| 1234');
+for(const target of document.querySelectorAll('.lines'))for(const text of samples){const row=document.createElement('div');row.className='line';row.textContent=text;target.append(row)}
+Promise.all([document.fonts.load('22px "Hampe Mono"',samples.join('')),document.fonts.load('22px "Original Goeist Mono"',samples.join(''))]).then(()=>{
+ function measure(text,face,on){const span=document.createElement('span');span.style.cssText='position:absolute;visibility:hidden;white-space:pre;font-size:22px;font-family:"'+face+'";font-feature-settings:"liga" '+(on?1:0);span.textContent=text;document.body.append(span);const width=span.getBoundingClientRect().width;span.remove();return width}
+ const records=samples.map(text=>({text,off:measure(text,'Hampe Mono',false),on:measure(text,'Hampe Mono',true),original:measure(text,'Original Goeist Mono',true)}));
+ window.hampeLigatureProof=records;
+ const passed=records.every(row=>Math.abs(row.off-row.on)<.01);
+ document.getElementById('result').textContent=passed?'修正后：四组样例的连字开关前后总宽一致，后面的字符仍在原位。':'检测到宽度差异，需要继续检查。';
+});
+</script></body></html>

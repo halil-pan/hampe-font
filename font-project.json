@@ -1,0 +1,12 @@
+{
+  "family": "Hampe",
+  "version": "0.1.0-preview.2",
+  "copyrightOwner": "Hampe Font Project Contributors",
+  "weights": {"Regular": 400, "Medium": 500, "Bold": 700},
+  "sourceDateEpoch": 1795824000,
+  "westernSource": "Goeist 0.1.0",
+  "chineseSource": "WenYuan Rounded SC 1.110",
+  "monoCell": 600,
+  "monoCjkScale": 1.2,
+  "monoLigatures": "preserve-original-ink-and-repair-grid-advance"
+}

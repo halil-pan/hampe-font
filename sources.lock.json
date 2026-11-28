@@ -1,0 +1,58 @@
+{
+  "files": [
+    {
+      "file": "Goeist-Regular.woff2",
+      "url": "https://cdn.jsdelivr.net/npm/goeist@0.1.0/assets/goeist-sans/Goeist-Regular.woff2",
+      "sha256": "c2ee1ba4805dd3c1174c51b0db3fb68e311a624ec4d01086654efb8b28b234b4",
+      "upstreamVersion": "0.1.0"
+    },
+    {
+      "file": "GoeistMono-Regular.woff2",
+      "url": "https://cdn.jsdelivr.net/npm/goeist@0.1.0/assets/goeist-mono/GoeistMono-Regular.woff2",
+      "sha256": "9435e749ba2afa5af593cae09b646a5ff5e20ca99b61e86579351b779c2f4478",
+      "upstreamVersion": "0.1.0"
+    },
+    {
+      "file": "WenYuanRoundedSC-Regular.ttf",
+      "url": "https://cdn.jsdelivr.net/gh/takushun-wu/WenYuanFonts@v1.110/ttf/WenYuanRoundedSC-Regular.ttf",
+      "sha256": "8609ea189b6cedef06f842486702a8132732eb98df11f2db161b04745cdd2bca",
+      "upstreamVersion": "1.110"
+    },
+    {
+      "file": "Goeist-Medium.woff2",
+      "url": "https://cdn.jsdelivr.net/npm/goeist@0.1.0/assets/goeist-sans/Goeist-Medium.woff2",
+      "sha256": "b55a6bcf063bad28756c15ec0f27a03842b86ce272b5c3a8a4e3857bf7ae7ddf",
+      "upstreamVersion": "0.1.0"
+    },
+    {
+      "file": "GoeistMono-Medium.woff2",
+      "url": "https://cdn.jsdelivr.net/npm/goeist@0.1.0/assets/goeist-mono/GoeistMono-Medium.woff2",
+      "sha256": "4df8f2279a84cc8bdc99b61f3977ddcf36d420e72431790b8be578ed3572e6f8",
+      "upstreamVersion": "0.1.0"
+    },
+    {
+      "file": "WenYuanRoundedSC-Medium.ttf",
+      "url": "https://cdn.jsdelivr.net/gh/takushun-wu/WenYuanFonts@v1.110/ttf/WenYuanRoundedSC-Medium.ttf",
+      "sha256": "923c1ae493c2b10777af765b6e88f8d31a01c6a43cb71931d1b43916f91ab8f9",
+      "upstreamVersion": "1.110"
+    },
+    {
+      "file": "Goeist-Bold.woff2",
+      "url": "https://cdn.jsdelivr.net/npm/goeist@0.1.0/assets/goeist-sans/Goeist-Bold.woff2",
+      "sha256": "3f4731a1923fa4bd1422ad9078aadf23fd073eb5415add138fb4498a99f1ee4f",
+      "upstreamVersion": "0.1.0"
+    },
+    {
+      "file": "GoeistMono-Bold.woff2",
+      "url": "https://cdn.jsdelivr.net/npm/goeist@0.1.0/assets/goeist-mono/GoeistMono-Bold.woff2",
+      "sha256": "93ded1e193ca322357b07a2dacc619de2cce10e7df0f08b6fae9302e3753103d",
+      "upstreamVersion": "0.1.0"
+    },
+    {
+      "file": "WenYuanRoundedSC-Bold.ttf",
+      "url": "https://cdn.jsdelivr.net/gh/takushun-wu/WenYuanFonts@v1.110/ttf/WenYuanRoundedSC-Bold.ttf",
+      "sha256": "f4a7b99dd1f1c6acc219d1f243719aa41e48a9f44182f380a6dac2e5458f48cf",
+      "upstreamVersion": "1.110"
+    }
+  ]
+}

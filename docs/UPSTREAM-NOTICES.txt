@@ -1,0 +1,29 @@
+Copyright 2026 Hampe Font Project Contributors (integration and build system).
+
+Copyright 2026 Aniket Pawar (Goeist, Goeist Mono and Goeist Serif modifications and rounded outlines)
+
+Upstream Geist Sans, Geist Mono and Geist Serif copyright notices:
+Copyright (c) 2023 Vercel, in collaboration with basement.studio
+Copyright 2024, 2026 The Geist Project Authors (https://github.com/vercel/geist-font)
+
+Copyright (c) 2024-2026, Takushun Wu (https://github.com/takushun-wu/),
+with Reserved Font Name 'WenYuan Sans', '文渊黑体', 'WenYuan Serif', '文渊宋体', 'WenYuan Rounded', '文渊圆体'.
+
+Copyright 2010-2025 Adobe (http://www.adobe.com/), with Reserved Font
+Name 'Source'. All Rights Reserved. Source is a trademark of Adobe in the United States
+and/or other countries.
+
+Copyright 2021-2025 Tamcy (https://github.com/chiron-fonts/chiron-sung-hk).
+
+Copyright 2022-2025 Shanggu Fonts (https://github.com/GuiWonder/Shanggu).
+
+© 2007–2024 Adobe, But Ko, CMEX, Creative Commons Corporation, GlyphWiki & Night Koo.
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/). Noto is a trademark of Google Inc.
+
+Saudi Riyal Font © Emran Alhaddad - Used under SIL Open Font License 1.1
+
+Copyright 2024 The SN Pro Project Authors (https://github.com/supernotes/sn-pro)
+
+Additional notice preserved from the upstream font metadata:
+Copyright (c) 2024-2026, Takushun Wu (https://github.com/takushun-wu/), with Reserved Font Name 'WenYuan Rounded', '文源圆体'. This font set contains glyphs from other fonts, the original authors of which own the copyright of the corresponding glyphs. For details, please refer to the license file attached to this font set.
