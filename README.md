@@ -1,5 +1,12 @@
 # Hampe
 
+<!-- hl-brand:block:halio-badges -->
+<a href="https://github.com/halil-pan#gh-light-mode-only"><img alt="HL: open source" src="https://raw.githubusercontent.com/halil-pan/hampe-font/main/.badges/light/signature.svg#gh-light-mode-only"></a>
+<a href="https://github.com/halil-pan#gh-dark-mode-only"><img alt="HL: open source" src="https://raw.githubusercontent.com/halil-pan/hampe-font/main/.badges/dark/signature.svg#gh-dark-mode-only"></a>
+<a href="https://github.com/halil-pan/hampe-font/blob/main/OFL.txt#gh-light-mode-only"><img alt="license: OFL-1.1" src="https://raw.githubusercontent.com/halil-pan/hampe-font/main/.badges/light/license.svg#gh-light-mode-only"></a>
+<a href="https://github.com/halil-pan/hampe-font/blob/main/OFL.txt#gh-dark-mode-only"><img alt="license: OFL-1.1" src="https://raw.githubusercontent.com/halil-pan/hampe-font/main/.badges/dark/license.svg#gh-dark-mode-only"></a>
+<!-- /hl-brand:block:halio-badges -->
+
 面向网页、编程和 Markdown 的开源中英文字体家族，基于 **Goeist** 与**文渊圆体 SC** 合成，保留全部上游版权和 OFL 授权。
 
 **[在线预览](https://halil-pan.github.io/hampe-font/)** · **[下载字体](https://github.com/halil-pan/hampe-font/releases/tag/v0.1.0-preview.2)** · [授权与来源](#授权与来源)

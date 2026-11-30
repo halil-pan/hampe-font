@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generator": "https://github.com/halil-pan/halio-badges",
+  "generatorRevision": "ec90eb8150a3937b3367d6da418b2ffa3e2aa4ed",
+  "mode": "static-subset",
+  "badgeIds": [
+    "signature",
+    "license"
+  ],
+  "config": {
+    "signature": {
+      "name": "HL",
+      "message": "open source",
+      "url": "https://github.com/halil-pan"
+    },
+    "github": {
+      "repository": "halil-pan/hampe-font",
+      "branch": "main"
+    },
+    "npm": {
+      "package": ""
+    },
+    "license": {
+      "text": "OFL-1.1",
+      "url": "https://github.com/halil-pan/hampe-font/blob/main/OFL.txt"
+    },
+    "outputDir": ".badges",
+    "markdownStyle": "github"
+  }
+}

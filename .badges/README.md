@@ -1,0 +1,4 @@
+<a href="https://github.com/halil-pan#gh-light-mode-only"><img alt="HL: open source" src="https://raw.githubusercontent.com/halil-pan/hampe-font/main/.badges/light/signature.svg#gh-light-mode-only"></a>
+<a href="https://github.com/halil-pan#gh-dark-mode-only"><img alt="HL: open source" src="https://raw.githubusercontent.com/halil-pan/hampe-font/main/.badges/dark/signature.svg#gh-dark-mode-only"></a>
+<a href="https://github.com/halil-pan/hampe-font/blob/main/OFL.txt#gh-light-mode-only"><img alt="license: OFL-1.1" src="https://raw.githubusercontent.com/halil-pan/hampe-font/main/.badges/light/license.svg#gh-light-mode-only"></a>
+<a href="https://github.com/halil-pan/hampe-font/blob/main/OFL.txt#gh-dark-mode-only"><img alt="license: OFL-1.1" src="https://raw.githubusercontent.com/halil-pan/hampe-font/main/.badges/dark/license.svg#gh-dark-mode-only"></a>
